@@ -26,6 +26,8 @@ Topic                                     |Content                              
 | [link](content/1-Python_Fundamentals/modules_pyton.ipynb)           | modules              |
 | [link](content/1-Python_Fundamentals/oop.ipynb)           | oop              |
 | [link](content/1-Python_Fundamentals/recursion.ipynb)           | recursion              |
+| [link](content/1-Python_Fundamentals/3-Conditionals_&_Boolean_Logic/1-Warmup-Collections-Student.ipynb)           | Class 3 warm-up: lists, tuples, sets, dictionaries ([answers](content/1-Python_Fundamentals/3-Conditionals_&_Boolean_Logic/1-Warmup-Collections-answers.ipynb))              |
+| [link](content/1-Python_Fundamentals/3-Conditionals_&_Boolean_Logic/2-Conditionals-Classroom-Student.ipynb)           | Conditionals and Boolean logic ([answers](content/1-Python_Fundamentals/3-Conditionals_&_Boolean_Logic/2-Conditionals-Classroom-answers.ipynb))              |
 
 
 ### DATA ANALYSIS
