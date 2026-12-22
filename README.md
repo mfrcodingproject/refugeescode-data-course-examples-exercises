@@ -26,6 +26,10 @@ Topic                                     |Content                              
 | [link](content/1-Python_Fundamentals/modules_pyton.ipynb)           | modules              |
 | [link](content/1-Python_Fundamentals/oop.ipynb)           | oop              |
 | [link](content/1-Python_Fundamentals/recursion.ipynb)           | recursion              |
+| [link](content/1-Python_Fundamentals/3-Conditionals_&_Boolean_Logic/1-Warmup-Collections-Student.ipynb)           | Class 3 warm-up: lists, tuples, sets, dictionaries ([answers](content/1-Python_Fundamentals/3-Conditionals_&_Boolean_Logic/1-Warmup-Collections-answers.ipynb))              |
+| [link](content/1-Python_Fundamentals/3-Conditionals_&_Boolean_Logic/2-Conditionals-Classroom-Student.ipynb)           | Conditionals and Boolean logic ([answers](content/1-Python_Fundamentals/3-Conditionals_&_Boolean_Logic/2-Conditionals-Classroom-answers.ipynb))              |
+| [link](content/1-Python_Fundamentals/4-Loops/1-Warmup-Conditionals-Student.ipynb)           | Class 4 warm-up: conditionals and Boolean logic ([answers](content/1-Python_Fundamentals/4-Loops/1-Warmup-Conditionals-answers.ipynb))              |
+| [link](content/1-Python_Fundamentals/4-Loops/2-Loops-Classroom-Student.ipynb)           | Loops: for, range, while ([answers](content/1-Python_Fundamentals/4-Loops/2-Loops-Classroom-answers.ipynb))              |
 
 
 ### DATA ANALYSIS

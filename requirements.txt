@@ -1,0 +1,10 @@
+ipykernel
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+scipy
+plotly
+requests
+fuzzywuzzy
